@@ -48,7 +48,7 @@ const projectsData = [
     The app offers both weekly and monthly calendar views, enabling users to get a clear overview of 
     their short-term and long-term schedules. Each appointment or task can be added, or deleted with a simple and intuitive interface.
     To enhance the user experience, the app includes support for light and dark mode, adapting to user preferences and system settings. 
-    Users also receive timely reminders — one 15 minutes before and another 1 day before each scheduled event — helping them stay prepared and organized.
+    Users also receive timely reminders one 15 minutes before and another 1 day before each scheduled event helping them stay prepared and organized.
     Whether you're planning work tasks, personal goals, or recurring activities, this app provides a structured yet flexible environment for keeping track 
     of what matters most.`,
     tags: ["Kotlin", "Jetpack Compose", "Room DB"],
@@ -130,6 +130,39 @@ const projectsData = [
     technologies: ["React", "Node.js", "JavaScript", "HTML", "CSS"],
     url: "https://crazysalon.se",
   },
+    {
+    id: "5",
+    title: "Train Ticket Parser Fine-Tuned AI Models",
+    description:
+      "Two fine-tuned AI models that automate train ticket parsing. One model processes ticket text, the other processes ticket images, and both output structured JSON.",
+    fullDescription: `This project focuses on automating the extraction of information 
+    from train tickets using two purpose-built fine-tuned AI models.
+    The first model is a text-based model fine-tuned to read raw ticket text
+    such as copied or pasted content from e-tickets and convert it into a clean, 
+    structured JSON object. The second model handles ticket images, processing 
+    scanned or photographed train tickets and performing the same extraction task 
+    purely from visual input.
+    Both models were fine-tuned on real train ticket data to understand
+    the unique formatting, abbreviations, and layout conventions used across
+    different ticket types. The output in both cases is a consistent JSON schema
+    containing fields such as passenger name, departure and arrival stations,
+    date, time, seat number, and ticket class.
+    The goal of the project was to eliminate manual data entry when processing large volumes of train tickets for example in corporate travel management or reimbursement workflows. By supporting both text and image inputs, the solution covers the full range of ticket formats that users encounter in practice.
+    Both models achieved 95% accuracy on their respective test sets, demonstrating strong and reliable performance for real-world ticket parsing.`,
+    tags: ["Python", "Machine Learning", "Fine-Tuning", "JSON"],
+    videoUrl: "",
+    githubUrl: "",
+    features: [
+      "Text-to-JSON model fine-tuned on train ticket data",
+      "Image-to-JSON model for scanned or photographed tickets",
+      "Consistent structured JSON output across both models",
+      "Handles varied ticket formats and layouts",
+      "Designed to eliminate manual data entry at scale",
+      "95% accuracy achieved on both text and image models",
+    ],
+    technologies: ["Python", "google colab", "JSON"],
+    url: "",
+  }
 ];
 
 const ProjectDetail = () => {
@@ -215,43 +248,45 @@ const ProjectDetail = () => {
           </div>
 
           {/* Video Demo */}
-          <div
-            className="mb-12 animate-scale-in max-w-md mx-auto"
-            style={{ animationDelay: "0.2s" }}
-          >
-            <div className="relative aspect-video rounded-2xl border-2 border-primary/30 bg-card/50 backdrop-blur hover-glow flex items-center justify-center">
-              {project.videoUrl ? (
-                <video
-                  src={project.videoUrl}
-                  controls
-                  className="w-full object-cover"
-                  poster="/placeholder.svg"
-                >
-                  Your browser does not support the video tag.
-                </video>
-              ) : (
-                <div className="text-center p-6">
-                  <p className="text-muted-foreground mb-2">
-                    No video demo available for this project.
-                  </p>
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-primary underline hover:opacity-80"
+          {(project.videoUrl || project.url) && (
+            <div
+              className="mb-12 animate-scale-in max-w-md mx-auto"
+              style={{ animationDelay: "0.2s" }}
+            >
+              <div className="relative aspect-video rounded-2xl border-2 border-primary/30 bg-card/50 backdrop-blur hover-glow flex items-center justify-center">
+                {project.videoUrl ? (
+                  <video
+                    src={project.videoUrl}
+                    controls
+                    className="w-full object-cover"
+                    poster="/placeholder.svg"
                   >
-                    Visit the website to see the project
-                  </a>
-                </div>
-              )}
+                    Your browser does not support the video tag.
+                  </video>
+                ) : (
+                  <div className="text-center p-6">
+                    <p className="text-muted-foreground mb-2">
+                      No video demo available for this project.
+                    </p>
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-primary underline hover:opacity-80"
+                    >
+                      Visit the website to see the project
+                    </a>
+                  </div>
+                )}
+              </div>
+              <p className="text-sm text-muted-foreground mt-3 text-center flex items-center justify-center gap-2">
+                <Play className="w-4 h-4" />
+                {project.videoUrl
+                  ? "Watch the video demo to see the project in action"
+                  : "You can visit the website to explore the project"}
+              </p>
             </div>
-            <p className="text-sm text-muted-foreground mt-3 text-center flex items-center justify-center gap-2">
-              <Play className="w-4 h-4" />
-              {project.videoUrl
-                ? "Watch the video demo to see the project in action"
-                : "You can visit the website to explore the project"}
-            </p>
-          </div>
+          )}
 
           {/* Project Details */}
           <div

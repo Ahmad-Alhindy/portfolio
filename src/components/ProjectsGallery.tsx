@@ -45,6 +45,15 @@ const projects = [
     tags: ["React", "Node.js", "JavaScript", "HTML", "CSS"],
     githubUrl: "",
   },
+  {
+    id: "5",
+    title: "Train Ticket Parser Fine-Tuned AI Models",
+    description:
+      "Two fine-tuned AI models that automate train ticket parsing. One model processes ticket text, the other processes ticket images, and both output structured JSON.",
+    image: "/trainTicket.png",
+    tags: ["Python", "Machine Learning", "Google Colab", "Fine-Tuning", "JSON"],
+    githubUrl: "",
+  },
 ];
 const ProjectsGallery = () => {
   return (
