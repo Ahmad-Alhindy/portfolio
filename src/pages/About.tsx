@@ -34,7 +34,6 @@ const About = () => {
 
   return (
     <div className="min-h-screen bg-background gradient-mesh">
-
       <div className="pt-32 pb-20 px-6 relative overflow-hidden">
         {/* Animated Background Elements */}
         <div className="absolute top-20 right-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl animate-float" />
@@ -82,13 +81,13 @@ const About = () => {
               style={{ animationDelay: "0.2s" }}
             >
               <div className="aspect-square rounded-3xl bg-gradient-to-br from-primary/20 to-accent/20 border border-primary/30 flex items-center justify-center hover-glow overflow-hidden group">
-                 <div className="text-center space-y-4 p-8">
-                    <img
-                      src="/personal_image2.jpeg"
-                      alt="Ahmad Alhindy"
-                      className="w-42 h-42 mx-auto rounded-full bg-gradient-to-br from-primary to-accent opacity-60 animate-glow-pulse group-hover:scale-110 transition-transform duration-500"
-                    />
-                  </div>
+                <div className="text-center space-y-4 p-8">
+                  <img
+                    src="/personal_image2.jpeg"
+                    alt="Ahmad Alhindy"
+                    className="w-42 h-42 mx-auto rounded-full bg-gradient-to-br from-primary to-accent opacity-60 animate-glow-pulse group-hover:scale-110 transition-transform duration-500"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -124,24 +123,29 @@ const About = () => {
             </h2>
             <div className="flex flex-wrap justify-center gap-4">
               {[
-                "React",
-                "JavaScript",
-                "TypeScript",
-                "Node.js",
-                "Tailwind CSS",
-                "Next.js",
-                "MySQL",
-                "Git",
-                "Figma",
-                "Docker",
                 "C++",
                 "Python",
                 "Java",
-                "Jetpack Compose",
                 "Kotlin",
+                "Jetpack Compose",
                 "Android Studio",
                 "Swift",
                 "Xcode",
+                "JavaScript",
+                "TypeScript",
+                "Next.js",
+                "React",
+                "Node.js",
+                "Express.js",
+                "Tailwind CSS",
+                "C#",
+                ".NET",
+                "MySQL",
+                "PostgreSQL",
+                "Firebase",
+                "Git",
+                "Figma",
+                "Docker",
               ].map((tech, index) => (
                 <span
                   key={index}
