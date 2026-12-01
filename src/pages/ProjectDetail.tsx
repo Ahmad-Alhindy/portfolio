@@ -162,7 +162,67 @@ const projectsData = [
     ],
     technologies: ["Python", "google colab", "JSON"],
     url: "",
-  }
+  },
+  {
+    id: "6",
+    title: "Spotmap",
+    description:
+      "A platform for finding local restaurants, cafés and services. Users can filter, compare and review places in Swedish, English and Arabic, while business owners manage their own page through an owner dashboard.",
+    fullDescription: `Spotmap is a full-stack platform for discovering local restaurants, cafés and services.
+    It launches in one city first but is built to scale to the whole of Sweden.
+    Visitors can browse and filter places by category, cuisine, dishes and dietary preferences, open detail pages
+    with menu, opening hours, map and reviews, save favorites and compare two places side by side.
+    Both businesses and individual dishes can be rated and reviewed.
+    Business owners register with email verification and manage their own page through an owner dashboard,
+    where they edit information, opening hours, the menu and the weekly lunch, and download a QR code to their page.
+    Admins manage businesses, products, filters, users and moderated reviews, using a role-based system
+    with four levels: user, owner, admin and super admin.
+    The platform is available in Swedish, English and Arabic with full right-to-left support, and content is
+    translated automatically to all three languages through the Google Translate API.
+    I built the entire solution myself: Next.js 15 with the App Router, Server Components and Server Actions,
+    a PostgreSQL database hosted on Neon, custom session-based authentication with bcrypt,
+    image storage in Cloudflare R2 optimized with sharp, email via Resend and payments via Stripe.
+    I also focused on performance. Moving the server region to Frankfurt, the same region as the database,
+    removed around 100 ms of latency per query, and I batched queries and rendered shared data on the server.
+    Spotmap is a real product with a registered company, a GDPR page, user terms and over 340 commits since January 2025.`,
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Stripe",
+      "Cloudflare R2",
+      "Vercel",
+    ],
+    videoUrl: "",
+    githubUrl: "",
+    features: [
+      "Browse and filter by category, cuisine, dishes and dietary preferences",
+      "Detail pages with menu, opening hours, map and reviews",
+      "Likes, favorites and side-by-side comparison of two places",
+      "Ratings and reviews for both businesses and individual dishes",
+      "Swedish, English and Arabic with right-to-left support and automatic translation",
+      "Dark and light theme",
+      "Owner dashboard for info, opening hours, menu and weekly lunch, plus a QR code to the page",
+      "Admin panel for businesses, products, filters, users and review moderation",
+      "Role-based access with four levels: user, owner, admin and super admin",
+    ],
+    technologies: [
+      "Next.js 15",
+      "React 18",
+      "TypeScript",
+      "PostgreSQL (Neon)",
+      "Custom session authentication (bcrypt)",
+      "Cloudflare R2 + sharp",
+      "Resend",
+      "Stripe",
+      "Google Translate API",
+      "Vitest",
+      "CSS Modules",
+      "Vercel",
+    ],
+    url: "https://spotmap.se",
+  },
 ];
 
 const ProjectDetail = () => {

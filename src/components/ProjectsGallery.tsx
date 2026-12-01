@@ -54,6 +54,23 @@ const projects = [
     tags: ["Python", "Machine Learning", "Google Colab", "Fine-Tuning", "JSON"],
     githubUrl: "",
   },
+  {
+    id: "6",
+    title: "Spotmap",
+    description:
+      "A platform for finding local restaurants, cafés and services. Users can filter, compare and review places in Swedish, English and Arabic, while business owners manage their own page through an owner dashboard.",
+    image: "/spotmap.png",
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Stripe",
+      "Cloudflare R2",
+      "Vercel",
+    ],
+    githubUrl: "",
+  },
 ];
 const ProjectsGallery = () => {
   return (
